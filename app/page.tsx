@@ -3,6 +3,9 @@ import Footer from "@/components/sections/Footer";
 import BrandSlider from "@/components/sections/BrandSlider";
 import HeroHeading from "@/components/sections/HeroHeading";
 import HeroScrollVideo from "@/components/sections/HeroScrollVideo";
+import WorkSlider from "@/components/sections/WorkSlider";
+import CoreServicesSection from "@/components/sections/CoreServices";
+import AboutCompany from "@/components/sections/AboutCompany";
 
 export default function Home() {
   return (
@@ -20,8 +23,12 @@ export default function Home() {
         */}
         <div className="relative z-30 bg-white mt-[-15vh] [mask-image:linear-gradient(to_bottom,transparent,black_200px)]">
           <div className="flex flex-col gap-24 pt-48 pb-24">
+            <AboutCompany />
+            <CoreServicesSection />
+               <WorkSlider />
             <BrandSlider />
             <HeroHeading />
+         
           </div>
         </div>
       </main>
